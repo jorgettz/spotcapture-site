@@ -4,32 +4,52 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SpotCapture</title>
-<meta name="claude:search" content="Πρόγραμμα για παίκτες τουρνουά: σώζεις τα spots που σε δυσκολεύουν με ένα κουμπί και τα μελετάς οργανωμένα. Με section για coaching.">
-<meta name="description" content="Πρόγραμμα για παίκτες τουρνουά: σώζεις τα spots που σε δυσκολεύουν με ένα κουμπί και τα μελετάς οργανωμένα. Με section για coaching.">
+<meta name="claude:search" content="SpotCapture: σώζεις τα poker spots που σε δυσκολεύουν με ένα κουμπί, βλέπεις ποια επαναλαμβάνονται και τα δουλεύεις στο coaching. Με δοκιμή μέσα στη σελίδα.">
+<meta name="description" content="SpotCapture: σώζεις τα poker spots που σε δυσκολεύουν με ένα κουμπί, βλέπεις ποια επαναλαμβάνονται και τα δουλεύεις στο coaching. Με δοκιμή μέσα στη σελίδα.">
 <meta property="og:title" content="SpotCapture">
-<meta property="og:description" content="Πρόγραμμα για παίκτες τουρνουά: σώζεις τα spots που σε δυσκολεύουν με ένα κουμπί και τα μελετάς οργανωμένα. Με section για coaching.">
-<meta name="theme-color" content="#1a1f2e">
+<meta property="og:description" content="SpotCapture: σώζεις τα poker spots που σε δυσκολεύουν με ένα κουμπί, βλέπεις ποια επαναλαμβάνονται και τα δουλεύεις στο coaching. Με δοκιμή μέσα στη σελίδα.">
+<meta name="theme-color" content="#0c0b18">
 <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/home.css">
 </head>
-<body>
+<body class="land">
 <header class="top">
   <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="34" height="35"><span>SpotCapture</span></a>
   <nav aria-label="Μενού / Menu"><a class="wide" href="index.html" aria-current="page"><span lang="el">Το πρόγραμμα</span><span lang="en">The app</span></a><a href="coaching/index.html">Coaching</a></nav>
   <div class="lang" role="group" aria-label="Γλώσσα / Language"><button type="button" data-lang="el" lang="el" aria-label="Ελληνικά">GR</button><button type="button" data-lang="en" lang="en" aria-label="English">EN</button></div>
 </header>
-<main>
-  <section class="hero">
-    <div class="intro"><h1><span lang="el">Ένα κουμπί στο session. Μελέτη με σειρά μετά.</span><span lang="en">One key in the session. Organized study after.</span></h1>
-    <p><span lang="el">Βλέπεις spot που δεν είσαι σίγουρος; Το σώζεις με ένα κουμπί και συνεχίζεις να παίζεις. Μετά τα βρίσκεις όλα μαζεμένα, χωρισμένα ανά τύπο.</span><span lang="en">Unsure about a spot? Save it with one key and keep playing. Afterwards everything is in one place, grouped by type.</span></p><div class="cta"><a class="btn main" href="coaching/index.html"><span lang="el">Πήγαινε στο Coaching</span><span lang="en">Go to Coaching</span></a><span><span lang="el">Το πρόγραμμα για Windows ετοιμάζεται.</span><span lang="en">The Windows app is on its way.</span></span></div></div>
-    <div class="card what" id="what"><h2><span lang="el">Τι κάνει</span><span lang="en">What it does</span></h2><article><h3><span lang="el">Capture με ένα κουμπί</span><span lang="en">One-key capture</span></h3><p><span lang="el">Πατάς το hotkey, τραβάς πάνω από το τραπέζι και συνεχίζεις να παίζεις. Το κουμπί το διαλέγεις εσύ.</span><span lang="en">Press your hotkey, drag over the table and keep playing. You pick the key.</span></p></article><article><h3><span lang="el">Library που τακτοποιείται μόνη της</span><span lang="en">A library that sorts itself</span></h3><p><span lang="el">Τα spots μπαίνουν σε κατηγορίες χωρίς να βάλεις tags. Τα περνάς ένα ένα και γράφεις σημείωση.</span><span lang="en">Spots go into categories without tagging. Go through them one by one and add a note.</span></p></article><article><h3><span lang="el">Patterns: τι σου ξανασυμβαίνει</span><span lang="en">Patterns: what keeps coming back</span></h3><p><span lang="el">Βλέπεις ποια spots σώζεις ξανά και ξανά. Εκεί είναι συχνά το leak. Το επιβεβαιώνεις ή το απορρίπτεις εσύ.</span><span lang="en">See which spots you keep saving. That is often where the leak is. You confirm it or dismiss it.</span></p></article></div>
+<main class="home">
+  <section class="sky">
+    <div class="say">
+      <h1><span lang="el">Κάθε spot που σε έκαψε, σε ένα μέρος.</span><span lang="en">Every spot that burned you, in one place.</span></h1>
+      <p><span lang="el">Το πιάνεις με ένα κουμπί την ώρα που παίζεις. Μετά βλέπεις τι σου ξανασυμβαίνει και το δουλεύεις.</span><span lang="en">Catch it with one key while you play. Then see what keeps coming back, and work on it.</span></p>
+      <div class="row"><a class="btn main" href="#app"><span lang="el">Δοκίμασέ το εδώ</span><span lang="en">Try it here</span></a><a class="btn" href="coaching/index.html">Coaching</a></div>
+    </div>
   </section>
-  <section id="screens" hidden><h2><span lang="el">Δες το</span><span lang="en">See it</span></h2><div class="gal" id="gal"></div></section>
-  <section class="cb" id="coaching"><div class="felt"><div><h2>Coaching</h2><p><span lang="el">Το πρόγραμμα σου δείχνει ποια spots σε δυσκολεύουν. Στο coaching μαθαίνεις πώς παίζονται και γιατί. Ξεκίνα με το ανοιχτό μάθημα.</span><span lang="en">The app shows which spots trouble you. In coaching you learn how to play them, and why. Start with the open lesson.</span></p><a class="btn main" href="coaching/index.html"><span lang="el">Πήγαινε στο Coaching</span><span lang="en">Go to Coaching</span></a></div><div class="bds"><span class="cards" aria-hidden="true"><span class="c s"><b>A</b><i>♠</i></span><span class="c h"><b>8</b><i>♥</i></span><span class="c d"><b>3</b><i>♦</i></span></span><span class="cards" aria-hidden="true"><span class="c h"><b>K</b><i>♥</i></span><span class="c d"><b>7</b><i>♦</i></span><span class="c d"><b>5</b><i>♦</i></span></span><span class="cards" aria-hidden="true"><span class="c d"><b>9</b><i>♦</i></span><span class="c h"><b>8</b><i>♥</i></span><span class="c s"><b>7</b><i>♠</i></span></span><span class="cards" aria-hidden="true"><span class="c s"><b>6</b><i>♠</i></span><span class="c h"><b>5</b><i>♥</i></span><span class="c d"><b>3</b><i>♦</i></span></span></div></div></section>
-  <section><h2><span lang="el">Ερωτήσεις</span><span lang="en">Questions</span></h2><div class="faq"><details><summary><span lang="el">Θα είναι δωρεάν;</span><span lang="en">Will it be free?</span></summary><p><span lang="el">Στην πρώτη φάση θα είναι δωρεάν.</span><span lang="en">It will be free in the first phase.</span></p></details><details><summary><span lang="el">Πού πάνε τα spots μου;</span><span lang="en">Where do my spots go?</span></summary><p><span lang="el">Μένουν στον υπολογιστή σου. Δεν ανεβαίνει τίποτα και κανείς άλλος δεν βλέπει τη μελέτη σου.</span><span lang="en">They stay on your computer. Nothing is uploaded and nobody else sees your study.</span></p></details><details><summary><span lang="el">Επιτρέπεται από τα sites;</span><span lang="en">Do poker sites allow it?</span></summary><p><span lang="el">Οι κανόνες διαφέρουν, και κάποια sites απαγορεύουν άλλα προγράμματα όσο παίζεις. Διάβασε τους όρους του site σου πριν το χρησιμοποιήσεις. Το SpotCapture σώζει μόνο εικόνες που τραβάς εσύ και δεν δίνει συμβουλές την ώρα του παιχνιδιού.</span><span lang="en">Rules differ, and some sites ban other software while you play. Read your site's terms before you use it. SpotCapture only saves images you take yourself and gives no advice during play.</span></p></details><details><summary><span lang="el">Τι άλλο έχει;</span><span lang="en">What else does it have?</span></summary><p><span lang="el">Υπενθυμίσεις για τουρνουά και late reg, και calculator για overlay.</span><span lang="en">Reminders for tournaments and late reg, and an overlay calculator.</span></p></details><details><summary><span lang="el">Υπάρχει για Mac;</span><span lang="en">Is there a Mac version?</span></summary><p><span lang="el">Προς το παρόν μόνο για Windows 10 και 11.</span><span lang="en">Windows 10 and 11 only for now.</span></p></details></div></section>
+  <section class="stage" id="app" aria-label="SpotCapture demo">
+    <div class="win">
+      <div class="bar"><img src="assets/logo.svg" alt="" width="20" height="20"><b>SpotCapture</b><span><span lang="el">Demo με παραδείγματα</span><span lang="en">Demo with sample data</span></span></div>
+      <div class="body"><div class="tabs" id="tabs" role="tablist"></div><div class="pane" id="pane" role="tabpanel" tabindex="-1"></div></div>
+      <div class="toast" id="toast" role="status"></div>
+    </div>
+  </section>
+  <section class="flow">
+    <h2><span lang="el">Από το τραπέζι μέχρι το μάθημα</span><span lang="en">From the table to the lesson</span></h2>
+    <ol>
+      <li><button type="button" data-tab="table"><b><span lang="el">Capture</span><span lang="en">Capture</span></b><span><span lang="el">Ένα κουμπί, σύρεις πάνω από το τραπέζι.</span><span lang="en">One key, drag over the table.</span></span></button></li>
+      <li><button type="button" data-tab="library"><b>Library</b><span><span lang="el">Δύο κλικ και μπαίνει στη θέση του.</span><span lang="en">Two clicks and it is filed.</span></span></button></li>
+      <li><button type="button" data-tab="patterns"><b>Patterns</b><span><span lang="el">Βλέπεις ποιο spot επαναλαμβάνεται.</span><span lang="en">See which spot keeps repeating.</span></span></button></li>
+      <li><button type="button" data-tab="coaching"><b>Coaching</b><span><span lang="el">Μαθαίνεις πώς παίζεται και γιατί.</span><span lang="en">Learn how to play it, and why.</span></span></button></li>
+    </ol>
+    <p><span lang="el">Μαζί έχει <button type="button" data-tab="events">υπενθυμίσεις για τουρνουά</button> και <button type="button" data-tab="overlay">υπολογισμό overlay</button>.</span><span lang="en">It also has <button type="button" data-tab="events">tournament reminders</button> and an <button type="button" data-tab="overlay">overlay calculator</button>.</span></p>
+  </section>
+  <section id="screens" hidden><h2><span lang="el">Το πρόγραμμα</span><span lang="en">The app</span></h2><div class="gal" id="gal"></div></section>
+  <section class="qa"><h2><span lang="el">Ερωτήσεις</span><span lang="en">Questions</span></h2><div class="faq"><details><summary><span lang="el">Θα είναι δωρεάν;</span><span lang="en">Will it be free?</span></summary><p><span lang="el">Στην πρώτη φάση θα είναι δωρεάν.</span><span lang="en">It will be free in the first phase.</span></p></details><details><summary><span lang="el">Πού πάνε τα spots μου;</span><span lang="en">Where do my spots go?</span></summary><p><span lang="el">Μένουν στον υπολογιστή σου. Δεν ανεβαίνει τίποτα και κανείς άλλος δεν βλέπει τη μελέτη σου.</span><span lang="en">They stay on your computer. Nothing is uploaded and nobody else sees your study.</span></p></details><details><summary><span lang="el">Επιτρέπεται από τα sites;</span><span lang="en">Do poker sites allow it?</span></summary><p><span lang="el">Οι κανόνες διαφέρουν, και κάποια sites απαγορεύουν άλλα προγράμματα όσο παίζεις. Διάβασε τους όρους του site σου πριν το χρησιμοποιήσεις. Το SpotCapture σώζει μόνο εικόνες που τραβάς εσύ και δεν δίνει συμβουλές την ώρα του παιχνιδιού.</span><span lang="en">Rules differ, and some sites ban other software while you play. Read your site's terms before you use it. SpotCapture only saves images you take yourself and gives no advice during play.</span></p></details><details><summary><span lang="el">Πότε βγαίνει;</span><span lang="en">When is it out?</span></summary><p><span lang="el">Το πρόγραμμα για Windows ετοιμάζεται. Μέχρι τότε δοκιμάζεις εδώ πώς δουλεύει.</span><span lang="en">The Windows app is being finished. Until then, you can try how it works here.</span></p></details><details><summary><span lang="el">Υπάρχει για Mac;</span><span lang="en">Is there a Mac version?</span></summary><p><span lang="el">Προς το παρόν μόνο για Windows 10 και 11.</span><span lang="en">Windows 10 and 11 only for now.</span></p></details></div></section>
 </main>
 <footer><p>© 2026 SpotCapture</p><p><span lang="el">Για ενήλικες (18+)</span><span lang="en">For adults (18+)</span></p><a href="privacy.html"><span lang="el">Απόρρητο</span><span lang="en">Privacy</span></a></footer>
 <script src="config.js"></script>
 <script src="assets/site.js"></script>
+<script src="assets/home.js"></script>
 </body>
 </html>

@@ -2,7 +2,7 @@
 
 Στατικό site, χωρίς build. Κάθε αλλαγή στο `main` ανεβαίνει μόνη της στο Netlify.
 
-- `index.html`: το πρόγραμμα
+- `index.html`: η αρχική, με demo του προγράμματος (`assets/home.js`)
 - `coaching/`: το section Coaching με τα μαθήματα
 - `config.js`: επικοινωνία για coaching, screenshots, λίστα μαθημάτων
 
