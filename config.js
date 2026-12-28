@@ -4,13 +4,6 @@ window.SITE = {
   // Όσο είναι κενό, δεν εμφανίζεται κουμπί επικοινωνίας.
   contact: "",
 
-  // Link για το SpotCapture-Setup.exe. Κενό = η σελίδα ευχαριστίας λέει ότι το link θα σταλεί με email.
-  download: "",
-
-  // Φαίνονται στην πολιτική απορρήτου.
-  owner: "",
-  email: "",
-
   // Screenshots από το πρόγραμμα, μέσα στο assets/. Κενό = το section δεν εμφανίζεται.
   // π.χ. { src: "assets/library.png", el: "Η library", en: "The library" }
   screens: [],
